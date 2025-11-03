@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  background-color: #dad621;
+  display: flex;
+  justify-content: flex-start;
+  justify-content: flex-end;
+  justify-content: center;
+  justify-content: space-around;
+  justify-content: space-evenly;
+  justify-content: space-between;
+  height: 15vh;
+  align-items: flex-start;
+  align-items: flex end;
+}
+
+h1 {
+  border: solid red;
+}
+
+nav {
+  border: solid rgb(14, 196, 29);
+  display: flex;
+  justify-content: space-evenly;
+  width: 40%;
+}/*# sourceMappingURL=style.css.map */
